@@ -1170,7 +1170,7 @@ const TOASTS = [
 ['DON\'T GIVE UP!', 'KEEP PUSHING!', 'STAY STRONG!', 'YOU CAN TURN THIS AROUND!'],
 ['NOT BAD!', 'SO CLOSE TO 3.0!', 'DON\'T GIVE UP!', 'ALMOST THERE!'],
 ['SHOWTIME!', 'NICE ONE!', 'LOOKING GOOD!', 'TAKE YOUR HEART!'],
-['ALL-OUT ATTACK! ★', 'UNSTOPPABLE!', 'PERFECT PLAY! ★', 'JACKPOT!']
+['ALL-OUT ATTACK! ★', 'UNSTOPPABLE!', 'PERFECT PLAY! ★', 'JACKPOT!★']
 ];
 let lastMsg = '';
 function flash(g) {
@@ -1206,5 +1206,6 @@ new MutationObserver(() => updateMood(el)).observe(el, { childList: true, charac
 function toggleSound() { muted = !muted; }
 pick(0);
 </script>
+<script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
